@@ -1,0 +1,27 @@
+.main{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    margin: auto auto auto auto;
+    width: 300px;
+    background:#D9E7F8;
+    padding: 25px;
+    border-radius: 5px;
+    border-bottom: 6px solid #D6C7FF;
+}
+
+.pic{
+    width:100px;
+}
+
+
+.information{
+    display: block;
+    margin-left: 30px;
+    text-align:center;
+
+}
+
+.individual{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
